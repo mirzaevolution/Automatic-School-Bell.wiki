@@ -1,4 +1,4 @@
-In this section, we will explain how to install Automatic School Bell v3. Before proceeding this section, please read all the requirements in the install requirement page for successful installation.
+In this section, i will explain how to install Automatic School Bell v3. Before proceeding this section, please read all the requirements in the install requirement page for successful installation.
 
 The most important thing you should be aware is it needs SQL Server 2008+. So, make sure you install it either Express version or Enterprise version.
 
