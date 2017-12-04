@@ -10,4 +10,4 @@ To edit data, you must select one schedule,  click "Edit" button, edit the field
 
 To remove data, click "Remove" data, select on the right side of datagrid the row that you'd like to remove, and click "Save" or "Cancel" button.
 
-After you add/edit/remove schedule, the service will be automatically refreshed to ensure new data is being used instead of stale data. Every operation is guaranteed to be responsive. Because it is using asynchronous operation so that it doesn't block main UI thread.
+After you add/edit/remove schedule, the service will be automatically refreshed to ensure new data is being used instead of stale data. Every operation is guaranteed to be responsive. Because it uses asynchronous operation so that it doesn't block main UI thread.
