@@ -26,7 +26,7 @@ This is the most important step. By default, it will automatically specify **"(l
 
 This is the last step, you just need to hit "Install" and it will finish installation process. You can launch it directly by ticking "Launch Automatic School Bell". 
 
-![scr4](https://raw.githubusercontent.com/mirzaevolution/Automatic-School-Bell/mster/ScreenShots/install4.PNG)
+![scr4](https://raw.githubusercontent.com/mirzaevolution/Automatic-School-Bell/master/ScreenShots/install4.PNG)
 
 ![scr5](https://raw.githubusercontent.com/mirzaevolution/Automatic-School-Bell/master/ScreenShots/install5.PNG)
 
